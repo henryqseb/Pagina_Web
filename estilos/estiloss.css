@@ -1,0 +1,64 @@
+/* Estilo general de la página */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  padding: 0;
+}
+
+/* Estilo del encabezado con logo */
+header {
+  display: flex;
+  align-items: center;
+  padding: 10px 20px;
+  background-color: #f5f5f5;
+  border-bottom: 1px solid #ccc;
+}
+
+header img {
+  height: 60px;
+  margin-right: 20px;
+}
+
+header h1 {
+  margin: 0;
+  font-size: 24px;
+  color: #333;
+}
+
+/* Contenedor de cada sección */
+.info {
+  padding: 20px;
+}
+
+/* Títulos */
+h1, h2, h3 {
+  color: #333;
+}
+
+/* Texto normal y listas */
+p, ul, li {
+  color: #444;
+}
+
+/* Imágenes */
+img {
+  width: 80%;
+  display: block;
+  margin: 10px auto;
+  border: 1px solid #ccc;
+}
+
+/* Listas */
+ul {
+  padding-left: 20px;
+}
+
+/* Enlaces */
+a {
+  color: #0066cc;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}

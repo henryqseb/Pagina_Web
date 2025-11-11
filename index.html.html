@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <title>Juegos del Hambre</title>
+  <link href="https://fonts.googleapis.com/css2?family=Roboto+Slab:ital,wght@1,400;1,700&display=swap" rel="stylesheet">
+  <link rel="icon" type="image/jpeg" href="imagenes/favicon.jpg">
+  <style>
+    body {
+      margin: 0;
+      font-family: 'Roboto Slab', serif;
+      font-style: italic;
+      color: #fff;
+      line-height: 1.6;
+      text-align: center;
+      background-color: black;
+    }
+
+    /* Portada */
+    .portada {
+      height: 100vh;
+      background: url("https://wallpapers.com/images/hd/katniss-everdeen-the-hunger-games-0cq9mfo35sg8q13b.jpg") no-repeat center center/cover;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+    }
+
+    .portada h1 {
+      font-size: 5em;
+      color: white;
+      text-shadow: 0 0 20px black;
+      margin: 0;
+    }
+
+    .portada a {
+      display: inline-block;
+      margin-top: 20px;
+      padding: 15px 30px;
+      background: orange;
+      color: white;
+      font-weight: bold;
+      text-decoration: none;
+      border-radius: 10px;
+      font-size: 1.5em;
+      text-shadow: 1px 1px 3px black;
+    }
+
+    /* Header */
+    header {
+      background: rgba(34,34,34,0.8);
+      padding: 10px 20px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+    }
+
+    header img {
+      height: 80px;
+      width: 160px; /* rectangular */
+      border-radius: 10px;
+      object-fit: cover;
+    }
+
+    nav {
+      display: flex;
+      align-items: center;
+      gap: 20px;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      font-weight: bold;
+      font-size: 1em;
+    }
+
+    input[type="text"] {
+      padding: 5px 10px;
+      border-radius: 5px;
+      border: 1px solid #fff;
+      background: rgba(255,255,255,0.9);
+      color: #000;
+      font-size: 1em;
+    }
+
+    /* Secciones */
+    .info {
+      background: url("https://wallpapers.com/images/hd/the-hunger-games-mockingjay-logo-art-r470598ojpjv0w1v.jpg") no-repeat center center/cover;
+      background-size: cover;
+      padding: 50px 20px;
+      text-align: justify;
+    }
+
+    .info h1, .info h2 {
+      color: orange;
+      text-shadow: 2px 2px 4px black;
+    }
+
+    .info p, .info ul {
+      max-width: 900px;
+      margin: 15px auto;
+      text-shadow: 1px 1px 3px black;
+      color: white;
+    }
+
+    ul {
+      list-style-type: square;
+      text-align: left;
+    }
+
+    img {
+      margin-top: 10px;
+      margin-bottom: 20px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px black;
+    }
+  </style>
+</head>
+
+<body>
+  <!-- Portada -->
+  <div class="portada">
+    <h1>JUEGOS DEL HAMBRE</h1>
+    <a href="#informacion">Ver Información</a>
+  </div>
+
+  <!-- Header -->
+  <header>
+    <img src="imagenes/favicon.jpg" alt="Logo de Los Juegos del Hambre">
+    <nav>
+      <a href="#informacion">Inicio</a>
+      <a href="#evidencia">Evidencia</a>
+      <a href="#parte3">Parte 3</a>
+      <input type="text" placeholder="Buscar...">
+    </nav>
+  </header>
+
+  <!-- Información -->
+  <section class="info" id="informacion">
+    <h1>Los Juegos del Hambre (2012) y En Llamas (2013)</h1>
+
+    <p>
+      <strong>Los Juegos del Hambre (2012)</strong><br>
+      La primera película se desarrolla en un mundo distópico llamado Panem, donde el Capitolio ejerce un control absoluto sobre los 12 distritos que lo rodean. Cada año, como castigo por un antiguo levantamiento, se organizan los "Juegos del Hambre", un evento televisado donde un chico y una chica de cada distrito deben competir en una lucha mortal hasta que solo quede un superviviente. La historia sigue a Katniss Everdeen, una joven valiente del Distrito 12, quien se ofrece como voluntaria para reemplazar a su hermana menor. Durante los juegos, Katniss demuestra ingenio, resistencia y un fuerte instinto de supervivencia mientras forma una compleja alianza con Peeta Mellark. La película aborda temas como la desigualdad social, la brutalidad del poder y la manipulación mediática, mientras Katniss se convierte en un símbolo de esperanza frente al opresivo Capitolio.
+    </p>
+
+    <p>
+      <strong>Los Juegos del Hambre: En Llamas (2013)</strong><br>
+      La segunda película continúa tras la victoria de Katniss y Peeta, quienes ahora se enfrentan a las consecuencias de haber desafiado al Capitolio. Para sofocar cualquier intento de rebelión, se ven obligados a participar nuevamente en una edición especial de los juegos, conocida como el Vasallaje de los Veinticinco, donde solo los vencedores anteriores son seleccionados como tributos. Katniss y Peeta deben enfrentarse a tributos aún más experimentados y peligrosos, mientras lidian con tensiones personales, alianzas estratégicas y la constante vigilancia del Capitolio. Esta entrega profundiza en la política y las tensiones sociales de Panem, mostrando cómo el miedo y la manipulación se entrelazan, y cómo Katniss comienza a asumir un rol más activo como símbolo de rebelión. La acción, el suspenso y el drama emocional se intensifican, dejando en claro que la lucha por la supervivencia es apenas el inicio de un conflicto mayor.
+    </p>
+
+    <h2>Crítica Constructiva</h2>
+    <p>
+      Las primeras dos películas de Los Juegos del Hambre logran capturar la atención del espectador gracias a su combinación de acción, drama y crítica social. La protagonista, Katniss, es un personaje fuerte y empático que sostiene la narrativa de manera efectiva. No obstante, algunos aspectos podrían mejorarse: la construcción del mundo de Panem a veces se siente superficial y ciertos personajes secundarios carecen de desarrollo, limitando la conexión emocional con ellos. A nivel técnico, la cinematografía y los efectos visuales cumplen su función, aunque algunas escenas de los juegos podrían haber sido más intensas para aumentar la sensación de peligro. En general, la saga transmite un mensaje poderoso sobre la resistencia frente a la opresión y la lucha por la justicia, dejando una base sólida para las entregas posteriores.
+    </p>
+  </section>
+
+ <!-- PARTE 2: Evidencia -->
+  <section class="info" id="evidencia">
+    <h1>Parte 2: Evidencia de la Ejecución de la Página Web</h1>
+    <h2>Paso 1: Evidencia del código realizado en Bloc de Notas</h2>
+    <img src="imagenes/Captura de pantalla 2025-10-06 212620.png" alt="Captura de Juegos del Hambre">
+
+    <h2>Paso 2: Descarga del servidor web WAMP</h2>
+    <img src="imagenes/Captura de pantalla 2025-10-06 203118.png" style="width:80%;" alt="Captura de pantalla">
+    <h2>Paso 3: Creación de las carpetas</h2>
+    <img src="imagenes/Captura de pantalla 2025-10-06 213149.png" style="width:80%;" alt="Captura de pantalla">
+    <img src="imagenes/Captura de pantalla 2025-10-06 213239.png" style="width:80%;" alt="Captura de pantalla">
+    <img src="imagenes/Captura de pantalla 2025-10-06 213320.png" style="width:80%;" alt="Captura de pantalla">
+    <h2>Paso 4: Ingreso al servidor local</h2>
+    <img src="imagenes/Captura de pantalla 2025-10-06 213718.png" style="width:80%;" alt="Captura de pantalla">
+
+    <h2>Paso 5: Ejecución de la página web</h2>
+    <img src="imagenes/Captura de pantalla 2025-10-06 213844.png" style="width:80%;" alt="Captura de pantalla">
+    <img src="imagenes/Captura de pantalla 2025-10-06 221942.png" style="width:80%;" alt="Captura de pantalla">
+ 
+ 
+  </section>
+
+  <!-- PARTE 3 -->
+  <section class="info" id="parte3">
+    <h1>Parte 3 del Proyecto</h1>
+    <p>Al previamente instalar el programa <strong>CPU-Z</strong> pude obtener el modelo de mi mainboard:</p>
+    <img src="imagenes/Captura de pantalla 2025-10-06 215436.png" style="width:80%;" alt="Captura de pantalla">
+    <img src="imagenes/Captura de pantalla 2025-10-06 215553.png" style="width:80%;" alt="Captura de pantalla">
+    <p>Posteriormente busqué el modelo en el datasheet:   
+    <a href="https://dlcdnta.asus.com/pub/ASUS/mb/LGA1200/Pro_Q470M-C/E16315_Pro_Q470M-C_UM_WEB.pdf?model=Pro%20Q470M-C/CSM&Signature=XcpoK2UOWRxpFYOv4kL05yopu2lLs4t5kHT8RJUQwr1zAffsOzVcws4abDmYWu1lY0wK7CFw706ih3Ef9Dbzq7jYDTg2vIjkmnYUFwk5gNQqciHK851jn3sn~LImvGf914Z0DrHjQhxJ9pGMfp2tKuFCV-7LYZDRFZZ~K05rqKw5Z7F8RquQ9FFjn6NeGzocl5XCifwkeiTW7h57R8gjw4JGerWuN~6Xo0ClfXwcKn0EpieTbvnBuL46y86cqDOWpSaGt8wyiP6gUpwmjeUL~dH2DsyvJ7qcM1N4Tvzh2zJiwSwGlRAdeI9-LFmewyC2FsGOv-OBJvJQFqHa-i9eXg__&Expires=1759849731&Key-Pair-Id=K2ITB7O97XKKCX" target="_blank">📄 Ver datasheet</a>
+</p>
+<ul>
+      <li>Tres caracteristicas de la datasheet:</li>
+      <li>Puede soportar hasta 128 GB de memoria DDR4 en 4 ranuras DIMM</li>
+      <li>Dispone de 2 Ranuras M.2 junto con 6 puertos SATA para almacenamiento</li>
+      <li>Integra LAN Gigabit con Intel l219-LM mas la tecnolgia ASUS LanGuard para protección y mejores tolerancias contra sobretensiones</li>
+    </ul>
+<p>Más detalles técnicos:  
+  <a href="https://www.asus.com/us/motherboards-components/motherboards/csm/pro-q470m-c-csm/techspec/" target="_blank">📄 Ver especificaciones técnicas</a>
+</p>
+
+    <img src="imagenes/Captura de pantalla 2025-10-06 220245.png" style="width:80%;" alt="Captura de pantalla">
+    <h3>UUID</h3>
+    <p>“Un Identificador único universal (UUID) es un código de 128 bits diseñado para ser único”.</p>
+    <h3>ASSET TAG</h3>
+    <p>Es un identificador usado para soporte técnico, como una huella digital del dispositivo.</p>
+    <h3>CPU SPEED</h3>
+    <p>Mide la cantidad de ciclos que el CPU ejecuta por segundo (GHz).</p>
+    <img src="imagenes/Captura de pantalla 2025-10-06 220502.png" style="width:80%;" alt="Captura de pantalla">
+    <h2>Links</h2>
+    <ul style="list-style:none;">
+      <ul>
+  <li><a href="https://www.intel.la/content/www/xl/es/gaming/resources/cpu-clock-speed.html" target="_blank">https://www.intel.la/content/www/xl/es/gaming/resources/cpu-clock-speed.html</a></li>
+  <li><a href="https://www.lenovo.com/ca/en/glossary/service-tag/" target="_blank">https://www.lenovo.com/ca/en/glossary/service-tag/</a></li>
+  <li><a href="https://es.wikipedia.org/wiki/Identificador_%C3%BAnico_universal" target="_blank">https://es.wikipedia.org/wiki/Identificador_%C3%BAnico_universal</a></li>
+</ul>
+<p><strong>Conclusión:</strong></p>
+<ul>
+  <li>Como conclusión, podemos decir que al realizar esta página web, nos ayudó a implementar herramientas como la inteligencia artificial (IA) para ejecutar correctamente el código y crear una página web. Como grupo, escogimos una película que fue de agrado para todos, además de que logramos levantar nuestro servidor web en WAMP, lo cual resultó muy interesante y no complicado. También obtuvimos el modelo de una mainboard y pudimos ingresar al UEFI.</li>
+</ul>
+
+<h2>Integrantes</h2>
+
+    <p><strong>Camila Villagrán</strong><br><strong>Isaak Romero</strong><br><strong>Henry Quijia</strong></p>
+  </section>
+
+</body>
+</html>
